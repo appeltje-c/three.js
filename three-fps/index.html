@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>three-fps</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Crosshair -->
+    <div id="crosshair" class="hidden"></div>
+
+    <!-- Desktop start overlay -->
+    <div id="overlay">
+      <div class="panel">
+        <h1>three-fps</h1>
+        <p class="desktop-only">Click to play</p>
+        <p class="mobile-only">Tap to play</p>
+        <ul class="desktop-only">
+          <li><b>WASD</b> — move</li>
+          <li><b>Mouse</b> — look</li>
+          <li><b>Space</b> — jump</li>
+          <li><b>Esc</b> — release mouse</li>
+        </ul>
+        <ul class="mobile-only">
+          <li><b>Left stick</b> — move</li>
+          <li><b>Drag right</b> — look</li>
+          <li><b>Button</b> — jump</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Mobile touch controls -->
+    <div id="touch-ui" class="hidden">
+      <div id="joystick">
+        <div id="joystick-knob"></div>
+      </div>
+      <button id="jump-btn" aria-label="Jump">JUMP</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
